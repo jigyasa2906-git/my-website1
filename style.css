@@ -1,0 +1,34 @@
+html{
+    background-color: #ffffff;
+}
+h1{
+    color: sienna;
+}
+h3{
+    color: darkblue;
+}
+#para{
+    color: maroon;
+    background-color:beige ;
+    font-style: italic;
+    font-size: larger;
+    font-family:sans-serif
+}
+
+
+#three{
+    margin: 10px;
+    border: 3px solid plum;
+    
+}
+h4{
+    color: darkolivegreen;
+    font-family:fantasy;
+    font-weight: lighter;
+    font-size: larger;
+}
+#hello{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: italic;
+    color:rgb(126, 16, 16);
+}
